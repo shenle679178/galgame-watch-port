@@ -1,3 +1,10 @@
+﻿> **仓库分工**
+> - 本仓库（**galgame-watch-port**）：文档、工具链、Compose 阅读器源码、RPK 逆向资料。纯代码，2 MB。
+> - 素材仓库（**[galgame-watch-assets](https://github.com/shenle679178/galgame-watch-assets)**）：160 个 RPK 原包 + 20 个移植 APK，2.4 GB。
+>
+> 分开的原因：代码要长期维护、不该被版权投诉或体积限制牵连；素材本质是分发，单独存放。
+
+---
 # Galgame Watch Port — 小米手环 Vela 视觉小说 → Android / Wear OS 移植
 
 把小米手环（Xiaomi Band 9 Pro / 10 Pro）上以 **Vela JS 应用**（`.rpk`）形式发布的视觉小说，逆向并移植成 **Android / Wear OS 原生应用**（Kotlin + Jetpack Compose）。
