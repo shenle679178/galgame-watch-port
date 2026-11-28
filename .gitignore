@@ -1,0 +1,11 @@
+﻿*.apk
+*.rpk
+*.zip
+*.7z
+*.exe
+build/
+.gradle/
+.gradle
+.kotlin/
+local.properties
+*.log
